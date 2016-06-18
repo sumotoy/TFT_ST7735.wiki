@@ -37,13 +37,13 @@ You should have something similar....<br>
 ![option 5](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_option5.jpg)<br>
 
 Here we choose templates. I provided 3 different templates for Fonts,Icons and Images. The Font one remain common to all presets but the image one has to be changed.<br>
-In brief, drag the 3 templates (sumotoy_icon_1.3.tmpl,sumotoy_font_2.3.tmpl,sumotoy_picture_1.3.tmpl) inside your LCD Image converter folder and choose templates as font:<br>
+In brief, drag the 3 templates (sumotoy_icon_1.3.tmpl,sumotoy_font_2.4.tmpl,sumotoy_picture_1.3.tmpl) inside your LCD Image converter folder and choose templates as font:<br>
 ![option 6](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_option6.jpg)
 <br>You hould press the 'Save As' button on top and save. This ensure the correct path of templates has been stored together all parameters. In future you should only change preset!<br>
 Now press 'OK' if you get a save prompt, do it.<br>
 ![option 7](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_option7.jpg)<br>
 
-6) Now you just need to convert your font. This is very simple, choose 'File-->Convert..' al follow and save your converted font in desktop or directly in the TFT_ILI9163C/_fonts folder.<br>
+6) Now you just need to convert your font. This is very simple, choose 'File-->Convert..' al follow and save your converted font in desktop or directly in the TFT_ST7735/_fonts folder.<br>
 ![step 6](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/fnt_prog6.jpg)<br>
 
 7) **IMPORTANT:** Remember to save your font in LCD Image Converter native file for future modifications! If you forget this you will to do again all editings! To do that go to menu 'File-->Save as..' and save in a separate folder you choose.<br>
@@ -80,7 +80,7 @@ Want to see the result?<br>
 *  inverse: yes
 * ------------------------------------------------------------------------------
 * Created by a custom template of LCD-Image-Converter for .s.u.m.o.t.o.y.
-* Font template version: 2.3
+* Font template version: 2.4
 * Note: Font height should be fixed and all glyps must have the same height!
 * ------------------------------------------------------------------------------
 *******************************************************************************/
@@ -105,7 +105,7 @@ const tImage defaultFont_0x20
 
 const tChar defaultFont_array[] = {{0x20, &defaultFont_0x20},...};
 
-const tFont defaultFont = { 96, defaultFont_array,0,9, RLE_no };
+const tFont defaultFont = { 96, defaultFont_array, 0, 9, 1, RLE_no, 0 };
 
 #endif
 ```
