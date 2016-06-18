@@ -6,14 +6,14 @@ Download the last beta here: http://www.riuson.com/lcd-image-converter/download<
 An example? 
 ```
 #include <SPI.h>
-#include <TFT_ILI9163C.h>
+#include <TFT_ST7735.h>
 
 #include "_icons/world.c"
 
 #define __CS1 	10
 #define __DC 	9
 
-TFT_ILI9163C tft1 = TFT_ILI9163C(__CS1, __DC);
+TFT_ST7735 tft1 = TFT_ST7735(__CS1, __DC);
 
 void setup()
 {
@@ -54,13 +54,13 @@ You should have something similar....<br>
 ![option 5](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/icn_options5.jpg)<br>
 
 Here we choose templates. I provided 3 different templates for Fonts,Icons and Images. The Font one remain common to all presets but the image one has to be changed.<br>
-In brief, drag the 3 templates (sumotoy_icon_1.3.tmpl,sumotoy_font_2.3.tmpl,sumotoy_picture_1.3.tmpl) inside your LCD Image converter folder and choose templates as image:<br>
+In brief, drag the 3 templates (sumotoy_icon_1.3.tmpl,sumotoy_font_2.4.tmpl,sumotoy_picture_1.3.tmpl) inside your LCD Image converter folder and choose templates as image:<br>
 ![option 6](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/icn_options6.jpg)
 <br>You hould press the 'Save As' button on top and save. This ensure the correct path of templates has been stored together all parameters. In future you should only change preset!<br>
 Now press 'OK' if you get a save prompt, do it.<br>
 ![option 7](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/icn_options7.jpg)<br>
 
-6) Now you just need to convert your icon. This is very simple, choose 'File-->Convert..' al follow and save your converted icon in desktop or directly in the TFT_ILI9163C/_icons folder.<br>
+6) Now you just need to convert your icon. This is very simple, choose 'File-->Convert..' al follow and save your converted icon in desktop or directly in the TFT_ST7735/_icons folder.<br>
 ![step 6](https://github.com/sumotoy/TFT_ILI9163C/blob/Docs/images/icn_prog7.jpg)<br>
 
 
